@@ -45,7 +45,7 @@ func Init() {
 
 	if DB_PATH == "" {
 		fmt.Println("DB_PATH environment variable not set, reading from command line arguments")
-		flag.StringVar(&DB_PATH, "db-path", "./test/idx1", "path to the database")
+		flag.StringVar(&DB_PATH, "db-path", "", "path to the database")
 	}
 
 	if _MAX_UPLOAD_SIZE == "" {
